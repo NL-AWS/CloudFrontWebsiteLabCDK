@@ -1,0 +1,28 @@
+{
+  "name": "AWS CDK Lab Environment",
+  "image": "mcr.microsoft.com/devcontainers/typescript-node:18",
+
+  "features": {
+    "ghcr.io/devcontainers/features/aws-cli:1": {
+      "version": "latest"
+    }
+  },
+
+  "postCreateCommand": "npm install -g aws-cdk && npm install",
+
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "amazonwebservices.aws-toolkit-vscode",
+        "ms-vscode.vscode-typescript-next"
+      ],
+      "settings": {
+        "terminal.integrated.defaultProfile.linux": "bash"
+      }
+    }
+  },
+
+  "forwardPorts": [],
+
+  "remoteUser": "node"
+}
